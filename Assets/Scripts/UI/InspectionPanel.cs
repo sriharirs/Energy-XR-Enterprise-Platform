@@ -19,6 +19,7 @@ public class InspectionPanel : MonoBehaviour
         }
 
         Rect panel = new Rect(Screen.width - 540, 70, 520, 280);
+        UITheme.DrawPanel(panel);
         
 
         string text;
